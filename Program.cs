@@ -1,10 +1,10 @@
 ﻿
-Engine engine = new Engine();
+Museum museum = new Museum();
 
-Console.WriteLine($"Initial status: {engine.IsRunning}");
+Tank tank = new Tank("Test Tank", new Engine());
 
-engine.Start();
-Console.WriteLine($"Current status: {engine.IsRunning}");
+museum.AddVehicle(tank);
 
-engine.Stop();
-Console.WriteLine($"Current status: {engine.IsRunning}");
+tank.Engine.Start();
+
+museum.UseAllVehicles();
