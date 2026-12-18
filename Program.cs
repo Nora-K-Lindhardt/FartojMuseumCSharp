@@ -1,7 +1,8 @@
-﻿
-Museum museum = new Museum();
+﻿Museum museum = new Museum();
 
-Tank tank = new Tank("Test Tank", new Engine());
+Engine engine = new Engine();
+
+Tank tank = new Tank("Tiger Tank", engine);
 
 museum.AddVehicle(tank);
 
